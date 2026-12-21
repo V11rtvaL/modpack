@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'ImmediatelyFast 1.17.1'
 [download]
 hash = 'a072863c3b4e7cfed81899d8d3115839a161a708'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/8905/48/ImmediatelyFast-NeoForge-1.17.1%2B26.3.jar'
 
 [update.curseforge]
 file-id = 8905048

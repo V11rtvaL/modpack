@@ -10,8 +10,7 @@ x-prismlauncher-version-number = 'call-your-horse-v2.2.3'
 [download]
 hash = '1f203238873bfe46a5763b9b40df970670291a7f'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10141/888/call-your-horse-v2.2.3.jar'
 
 [update.curseforge]
 file-id = 10141888

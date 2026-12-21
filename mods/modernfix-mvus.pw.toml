@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'modernfix-neoforge-5.27.23+mc26.3'
 [download]
 hash = 'f0e63ec7281e6980324f5e8fa134d1aed4f5635e'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/9157/19/modernfix-neoforge-5.27.23%2Bmc26.3.jar'
 
 [update.curseforge]
 file-id = 9157019

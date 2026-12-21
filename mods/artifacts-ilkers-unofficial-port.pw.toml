@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'artifacts-neoforge-15.1.3+26.3.port.jar'
 [download]
 hash = '5d6091e754ba44dec50c8341bdd1fadec3a1d27b'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/9637/351/artifacts-neoforge-15.1.3-26.3.port.jar'
 
 [update.curseforge]
 file-id = 9637351

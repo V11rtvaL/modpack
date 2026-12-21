@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'open-parties-and-claims-neoforge-26.3-0.34.1.j
 [download]
 hash = 'e4a1bb6b4dd7fd5bbbbbf7fd6762748d1f780ef6'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/9927/861/open-parties-and-claims-neoforge-26.3-0.34.1.jar'
 
 [update.curseforge]
 file-id = 9927861

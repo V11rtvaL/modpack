@@ -10,8 +10,7 @@ x-prismlauncher-version-number = 'appleskin-neoforge-mc26.3-3.0.10.jar'
 [download]
 hash = '1eaf890236c4d0815a3bd0933fd55174ff6249cd'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/8907/904/appleskin-neoforge-mc26.3-3.0.10.jar'
 
 [update.curseforge]
 file-id = 8907904

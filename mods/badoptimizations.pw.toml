@@ -11,8 +11,7 @@ x-prismlauncher-version-number = '3.0.2 (26.1-26.4)'
 [download]
 hash = '074b20e416206e11713fd98ede0e770bf3530146'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10148/541/BadOptimizations-3.0.2-26.1-4.jar'
 
 [update.curseforge]
 file-id = 10148541

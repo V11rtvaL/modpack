@@ -10,8 +10,7 @@ x-prismlauncher-version-number = 'inventoryessentials-neoforge-26.3-26.3.0.6.jar
 [download]
 hash = 'a0fe810d502dcbc320349e135dbfdda4ef1b9dec'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10034/203/inventoryessentials-neoforge-26.3-26.3.0.6.jar'
 
 [update.curseforge]
 file-id = 10034203

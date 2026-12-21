@@ -10,8 +10,7 @@ x-prismlauncher-version-number = '31.25.0.136 for NeoForge 26.3'
 [download]
 hash = '550363026ee8cd5610da4b974155b6bf03590988'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10060/882/jei-26.3-neoforge-31.25.0.136.jar'
 
 [update.curseforge]
 file-id = 10060882

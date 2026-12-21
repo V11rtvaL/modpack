@@ -10,8 +10,7 @@ x-prismlauncher-version-number = 'xaeroworldmap-neoforge-26.3-1.47.3.jar'
 [download]
 hash = '4a5de2e699f45482617133c3ff5bf09004a778f1'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10133/115/xaeroworldmap-neoforge-26.3-1.47.3.jar'
 
 [update.curseforge]
 file-id = 10133115

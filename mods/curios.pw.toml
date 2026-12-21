@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'curios-neoforge-17.0.2-26.3.jar'
 [download]
 hash = 'f7c3d7e1482349b5e0bb45d54f2d32f882472c67'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/9822/276/curios-neoforge-17.0.2-26.3.jar'
 
 [update.curseforge]
 file-id = 9822276

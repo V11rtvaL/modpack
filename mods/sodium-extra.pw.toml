@@ -10,8 +10,7 @@ x-prismlauncher-version-number = '[NeoForge] mc26.3-0.9.7'
 [download]
 hash = 'd1e5e4cf69930a438bc1520ba4a7339f08f33dee'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10118/120/sodium-extra-neoforge-0.9.7-mc26.3.jar'
 
 [update.curseforge]
 file-id = 10118120

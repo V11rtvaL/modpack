@@ -10,8 +10,7 @@ x-prismlauncher-version-number = 'ferritecore-9.0.0-neoforge'
 [download]
 hash = 'b8bfb14ba6ce7068aae08c3a132ca40bda6bd143'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/7806/39/ferritecore-9.0.0-neoforge.jar'
 
 [update.curseforge]
 file-id = 7806039

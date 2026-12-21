@@ -11,8 +11,7 @@ x-prismlauncher-version-number = '1.10.199 (NeoForge 26.3)'
 [download]
 hash = '62dacce525bee56dac1200612aea31243a23814b'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10143/618/spark-1.10.199-neoforge.jar'
 
 [update.curseforge]
 file-id = 10143618

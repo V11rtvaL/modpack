@@ -10,8 +10,7 @@ x-prismlauncher-version-number = 'xaerominimap-neoforge-26.3-26.6.3.jar'
 [download]
 hash = 'dbf56109dd8051134b1cc237021eacbb5f4b17c1'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10133/78/xaerominimap-neoforge-26.3-26.6.3.jar'
 
 [update.curseforge]
 file-id = 10133078

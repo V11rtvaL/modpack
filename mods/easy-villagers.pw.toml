@@ -9,8 +9,7 @@ x-prismlauncher-version-number = '[NEOFORGE][26.3] Easy Villagers 1.1.49+26.3'
 [download]
 hash = '54e34ccb8c7c5cd5cbac0a3a04a70a8269b23116'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/9289/518/easy-villagers-neoforge-1.1.49%2B26.3.jar'
 
 [update.curseforge]
 file-id = 9289518

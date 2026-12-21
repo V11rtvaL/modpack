@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'Lithium mc26.3.x-0.26.6 for Neoforge'
 [download]
 hash = '16cd18033f6b669e3d011675cda6a2609b4c3ab3'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10135/972/lithium-neoforge-0.26.6-mc26.3.jar'
 
 [update.curseforge]
 file-id = 10135972

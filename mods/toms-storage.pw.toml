@@ -9,8 +9,7 @@ x-prismlauncher-version-number = "[NeoForge] Tom's Storage 26.3-2.12.3"
 [download]
 hash = '83fb39353eb875af521efb8f7ada01a8a6c16c30'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/9196/712/toms_storage-26.3-2.12.3.jar'
 
 [update.curseforge]
 file-id = 9196712

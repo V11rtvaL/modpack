@@ -10,8 +10,7 @@ x-prismlauncher-version-number = '[NeoForge] mc26.3-2.2.9'
 [download]
 hash = '185462a0bf7a2e6bdd87bcaf81a84c15d74f0bf2'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10159/57/reeses-sodium-options-neoforge-2.2.9-mc26.3.jar'
 
 [update.curseforge]
 file-id = 10159057

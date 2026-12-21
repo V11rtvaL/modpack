@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'BuildPaste_NeoForge-26.3v3.0.3.jar'
 [download]
 hash = '5eb3c603117696963364de395ab577f68a6eb6bb'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/9122/34/BuildPaste_NeoForge-26.3v3.0.3.jar'
 
 [update.curseforge]
 file-id = 9122034

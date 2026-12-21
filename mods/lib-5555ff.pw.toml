@@ -11,8 +11,7 @@ x-prismlauncher-version-number = '5555ff-lib-v1.4.0'
 [download]
 hash = '4e84aa378e58839fc686ca2a58732586140966d5'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10141/707/lib-5555ff-v1.4.0.jar'
 
 [update.curseforge]
 file-id = 10141707

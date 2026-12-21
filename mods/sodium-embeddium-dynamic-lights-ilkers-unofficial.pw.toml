@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'sodiumdynamiclights-neoforge-1.0.12-26.3.port.
 [download]
 hash = '4dc3eb00004540e0079348a63698dc6fc557af0f'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/9781/83/sodiumdynamiclights-neoforge-1.0.12-26.3.port.jar'
 
 [update.curseforge]
 file-id = 9781083

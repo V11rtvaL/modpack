@@ -10,8 +10,7 @@ x-prismlauncher-version-number = '[26.3 NeoForge] Mouse Tweaks 2.31'
 [download]
 hash = 'de224d4e3c270b749345c3a6703b51336a3ce5d3'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/8890/228/MouseTweaks-neoforge-mc26.3-2.31.jar'
 
 [update.curseforge]
 file-id = 8890228

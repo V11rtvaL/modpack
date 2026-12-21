@@ -11,8 +11,7 @@ x-prismlauncher-version-number = 'balm-neoforge-26.3-26.3.0.4.jar'
 [download]
 hash = 'fe0489422af1c3a3df6a3c75389e1af88cf61b4c'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://mediafilez.forgecdn.net/files/10032/253/balm-neoforge-26.3-26.3.0.4.jar'
 
 [update.curseforge]
 file-id = 10032253
