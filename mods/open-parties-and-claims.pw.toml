@@ -1,0 +1,19 @@
+filename = 'open-parties-and-claims-neoforge-26.3-0.34.1.jar'
+name = 'Open Parties and Claims'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'open-parties-and-claims-neoforge-26.3-0.34.1.jar'
+
+[download]
+hash = 'e4a1bb6b4dd7fd5bbbbbf7fd6762748d1f780ef6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9927861
+project-id = 636608

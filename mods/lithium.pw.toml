@@ -1,0 +1,19 @@
+filename = 'lithium-neoforge-0.26.6-mc26.3.jar'
+name = 'Lithium (Fabric/NeoForge)'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Lithium mc26.3.x-0.26.6 for Neoforge'
+
+[download]
+hash = '16cd18033f6b669e3d011675cda6a2609b4c3ab3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10135972
+project-id = 360438

@@ -1,0 +1,18 @@
+filename = 'Clumps-neoforge-26.3-26.3.2.jar'
+name = 'Clumps'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Clumps-neoforge-26.3-26.3.2.jar'
+
+[download]
+hash = 'aeb6689f2f3840021a8af0b02248ece388d262ab'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8897017
+project-id = 256717

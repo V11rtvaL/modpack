@@ -1,0 +1,22 @@
+filename = 'inventoryessentials-neoforge-26.3-26.3.0.6.jar'
+name = 'Inventory Essentials'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'inventoryessentials-neoforge-26.3-26.3.0.6.jar'
+
+[download]
+hash = 'a0fe810d502dcbc320349e135dbfdda4ef1b9dec'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10034203
+project-id = 368825
+
+[[x-prismlauncher-dependencies]]
+addonId = '531761'
+type = 'REQUIRED'

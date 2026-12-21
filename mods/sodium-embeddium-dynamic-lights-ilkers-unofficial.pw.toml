@@ -1,0 +1,19 @@
+filename = 'sodiumdynamiclights-neoforge-1.0.12-26.3.port.jar'
+name = 'Sodium/Embeddium Dynamic Lights — İlker’s Unofficial Port'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'sodiumdynamiclights-neoforge-1.0.12-26.3.port.jar'
+
+[download]
+hash = '4dc3eb00004540e0079348a63698dc6fc557af0f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9781083
+project-id = 1815808

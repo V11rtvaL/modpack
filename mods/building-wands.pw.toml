@@ -1,0 +1,22 @@
+filename = 'BuildingWands_3.3.4_release_neoforge_26.3.jar'
+name = 'Building Wands'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.3.4_release_neoforge_26.3'
+
+[download]
+hash = '48f129b34c17262f130e32d3dfb085551763a25a2a84ba5c7b69aa7bb34cc24866f98c56f5ed615902f02b2f91f00df2895e1c74cb8f9d21ef2de3c7da4dbe5e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/XkisZUfp/versions/no8yqPKL/BuildingWands_3.3.4_release_neoforge_26.3.jar'
+
+[update.modrinth]
+mod-id = 'XkisZUfp'
+version = 'no8yqPKL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

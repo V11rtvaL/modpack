@@ -1,0 +1,13 @@
+name = "Virtual's Hardcore Realm"
+author = "Virtv4L"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6e6536b140251b535f86a6cd3f6ef7478e375644ae92461a8a2ee08e57b4965d"
+
+[versions]
+minecraft = "26.3"
+neoforge = "26.3.0.118"

@@ -1,0 +1,18 @@
+filename = 'appleskin-neoforge-mc26.3-3.0.10.jar'
+name = 'AppleSkin'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'appleskin-neoforge-mc26.3-3.0.10.jar'
+
+[download]
+hash = '1eaf890236c4d0815a3bd0933fd55174ff6249cd'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8907904
+project-id = 248787

@@ -1,0 +1,22 @@
+filename = 'call-your-horse-v2.2.3.jar'
+name = 'Call Your Horse'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.9', '1.21.10', '1.21.11', '26.1', '26.1.1', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'call-your-horse-v2.2.3'
+
+[download]
+hash = '1f203238873bfe46a5763b9b40df970670291a7f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10141888
+project-id = 1426188
+
+[[x-prismlauncher-dependencies]]
+addonId = '1495273'
+type = 'REQUIRED'

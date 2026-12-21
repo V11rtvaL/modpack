@@ -1,0 +1,172 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "6bc140b5055d5b057e5ca79abd0a87ad6626c8f1faed07b2a7cb7f254af2af35"
+metafile = true
+
+[[files]]
+file = "mods/artifacts-ilkers-unofficial-port.pw.toml"
+hash = "55d7695d502cefd8a1b5a03e4764135b12511a77a067f5182ed9758829b00de8"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "83937f7a14713e1475a3e8e75e4eff905529d271388cc463b3727023fa84c2cd"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "a9e27c401a25ed64dc70fb8b1fe8219c347bf1aaf411c2cc934c503211c11f4b"
+metafile = true
+
+[[files]]
+file = "mods/building-wands.pw.toml"
+hash = "f6e2ed835ffb6a41fdb087db1e1815e84eeb8b7a2554c04c9be98d0a13c3b0df"
+metafile = true
+
+[[files]]
+file = "mods/buildpaste.pw.toml"
+hash = "af430983420191fd88ca70d1cb7970728131ed55ced775f71063fbf888836fb5"
+metafile = true
+
+[[files]]
+file = "mods/call-your-horse.pw.toml"
+hash = "3b4da36c2351cb3c1c0e483238e62140eb0b14baf498c1486cc58b89affe3c34"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "ff9683c63979f96195b7684bf54f1e2e2663e1c2f6b23c72353325d7bda46699"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "a794d16d147a2078a2cfcc177abb037684e38a4f455c0f544916a915c089a0dd"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "fddaf03398f08971817081346b9d96ef25cef757ac63801f63e9545ac0ed0d7b"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "71ccb181ac045dd5dcd000ce3c53ff79684565a5bc50e64a300640527745211a"
+metafile = true
+
+[[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "78c57fc7b0b0a6c4c5da947095812fc930448180dc1a28150614fd83fff09f58"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-neoforge-1.12.3-mc26.3.jar"
+hash = "7c9b8c30f983d5a13e91cfcf3d3f157fc566668b1176562074f4d4a9e51e72ee"
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "af118131b9bc273a69f66252ccea860071b40934dd9ef5903d0fa481bcd98055"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "a69bb62f7004ae2ec3af24e8f9d128d98d09d5aee681e1ddf697c6c3ecdb020e"
+metafile = true
+
+[[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "d0e1f39953404bb10d7f6b183c008381df2cd218b5ee2f0bd27bba59c435c1f8"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "2861d3e377fd81732c8dc0ce3884bedd707484f070d8c620c164ca0eb5578662"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "195adadd5f69564ed50eaf62a0b13a75966f7e62a41088274a2786bab46dd0d3"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "8e3fb68afc4b29f95efc514b7b87d150ec8922bb20113c9d714d48d047c4e66a"
+metafile = true
+
+[[files]]
+file = "mods/lib-5555ff.pw.toml"
+hash = "fad14ddeb383c8a5b25ded79756f111dcc1ab96e6be5f17155ab28e583cb6868"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "1c45a91df102f77ebfa4a51de5ff0b40e69b2d0c1f5d51dbee4180f8079b90c8"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "1febb578f55e5fdc652c8b1c0da198e1be87f7ece85d2b255a2a40e6537de275"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "1223579b01359c7d8cd07d3ac12bc6a1416165ae93b0e42555811ff3775e4aa8"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "0f9360ffd5d594390afe1b0704297f78805bcd26e3db7c4a4f534f0e4d37397c"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims.pw.toml"
+hash = "1be897db6728bd50589e242f3f4a3da139a006473bdc683cf130d566020b33cb"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "cef3efc72ecb4dc3cdda2062cb82ddf5ebdc0c409c7f5ae2dcaf5a572f6398bf"
+metafile = true
+
+[[files]]
+file = "mods/skinrestorer-2.11.1+26.3-neoforge.jar"
+hash = "d92d116d8e93f9fe07c75164231b4547e1d60a383db3a2d4b71c2c79eb69f8cd"
+
+[[files]]
+file = "mods/sodium-embeddium-dynamic-lights-ilkers-unofficial.pw.toml"
+hash = "9bf77771f42b648f864cbb8714d58bc7695fdc64472253843d45d3cfc91581bb"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "f3109dfff52637c0566eb4e7a1823333b3ef9480cf9ba8485bac9115b628f96e"
+metafile = true
+
+[[files]]
+file = "mods/sodium-neoforge-0.9.4-mc26.3.jar"
+hash = "9410909a8010ce250005bfb671ea89e623e3553c64a2f47785aabc26d1aaf916"
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "baba37e4cae88367512808abbafd0f580d4f6250596c9c82a7c8fa037a302174"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "4df449bd70b89f636d871b8e88f835a84fb569cb10441a1ca7cd50d7165982b7"
+metafile = true
+
+[[files]]
+file = "mods/vhr_core-1.0.0.jar"
+hash = "09d3a63c4fbd9f70040e1533d9fe8949c59401b7f2119e95f7ea71e871208fee"
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "6f812fa01f3dd27883c74dfeaf887e09573c05e85c07060e7465f85dcd3b9c02"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "533388c71563d47b57b99b5934351bc2b9579023d389abe706231901a0822720"
+metafile = true

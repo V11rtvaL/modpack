@@ -1,0 +1,30 @@
+filename = 'reeses-sodium-options-neoforge-2.2.9-mc26.3.jar'
+name = "Reese's Sodium Options"
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[NeoForge] mc26.3-2.2.9'
+
+[download]
+hash = '185462a0bf7a2e6bdd87bcaf81a84c15d74f0bf2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10159057
+project-id = 511319
+
+[[x-prismlauncher-dependencies]]
+addonId = '447673'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '455508'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '394468'
+type = 'REQUIRED'
