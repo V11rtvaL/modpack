@@ -1,12 +1,12 @@
 name = "Virtual's Hardcore Realm"
 author = "Virtv4L"
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a860fb7154cf15adc3c312b699fc8b81f260bdb253d8920f0c285858d5741357"
+hash = "8e8b9007567f943d7ef1f1529fec7aba7b8fc534ed4e9ba4a2b73c10d9c22089"
 
 [versions]
 minecraft = "26.3"
