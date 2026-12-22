@@ -159,7 +159,7 @@ metafile = true
 
 [[files]]
 file = "mods/vhr_core-1.0.0.jar"
-hash = "e7db83a196c9a6320d40217f7a3647a3b2a0ee84a52d71574fdb0e6e8a0167ec"
+hash = "427cee81d5d9d4331f06949dddee9d36d185a6d138d5a51d278a64bff165f78c"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
