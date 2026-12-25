@@ -26,11 +26,6 @@ hash = "f6e2ed835ffb6a41fdb087db1e1815e84eeb8b7a2554c04c9be98d0a13c3b0df"
 metafile = true
 
 [[files]]
-file = "mods/buildpaste.pw.toml"
-hash = "481a015ce8d8d34e8ff03eab1c4e569af33074d1d993a361cadcce69c2959fed"
-metafile = true
-
-[[files]]
 file = "mods/call-your-horse.pw.toml"
 hash = "9917b39045edbfdd01b579ed5cf80da1b1578c1e5bb96c388c0bceeff6dbb77c"
 metafile = true
@@ -159,7 +154,7 @@ metafile = true
 
 [[files]]
 file = "mods/vhr_core-1.0.0.jar"
-hash = "3d68bc3bf9d56778cb8b6f7e2622f0d7212726dc9b5a64c8a748abf7b05600f7"
+hash = "5fe4bd4f297503619c73b1fa8796fb2b4ebbb989162ea6dcb925413d394f9376"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
